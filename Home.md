@@ -5,8 +5,8 @@
 
 # Articles
 
-[기상예보, 인공지능과 만나다](http://www.etoday.co.kr/news/section/newsview.php?idxno=1353616)
-
+* [기상예보, 인공지능과 만나다](http://www.etoday.co.kr/news/section/newsview.php?idxno=1353616)
+* [Improving the Accuracy of Weather Forecasting with Deep Learning](https://www.hpcwire.com/solution_content/hpe/weather-climate/improving-accuracy-weather-forecasting-deep-learning/)
 
 # Links
 
